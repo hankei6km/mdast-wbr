@@ -38,7 +38,7 @@
     "yargs": "^18.2.1"
   },
   "devDependencies": {
-    "@swc/core": "^1.16.30",
+    "@swc/core": "^1.16.31",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",
     "@types/mdast": "^4.0.4",
